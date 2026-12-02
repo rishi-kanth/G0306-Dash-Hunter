@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SUNSET CITY: DASH HUNTER</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-wrapper">
+
+        <header class="header">
+            <div class="logo">SUNSET <span>CITY</span></div>
+
+            <div class="hud">
+                <div>LEVEL <span id="level">1</span></div>
+                <div>SCORE <span id="score">0</span></div>
+                <div>LIVES <span id="lives">♥ ♥ ♥</span></div>
+                <div>TIME <span id="timer">00:00</span></div>
+            </div>
+        </header>
+
+        <canvas id="game" width="960" height="600"></canvas>
+
+        <footer class="bottom">
+
+            <div class="controls">
+                MOVE: <b>WASD / ARROWS</b>
+                &nbsp; DASH: <b>SPACE</b>
+
+                <br>
+
+                Defeat enemies ONLY during dash windows.
+
+                <div class="dash-bar">
+                    <div id="dashFill"></div>
+                </div>
+            </div>
+
+            <button id="restartBtn">RESTART</button>
+
+        </footer>
+
+        <div id="overlay">
+            <div class="overlay-content">
+
+                <h1 id="overlayTitle">SUNSET CITY</h1>
+                <h2 id="overlaySubtitle">DASH HUNTER</h2>
+
+                <p id="overlayDescription">
+                    Welcome to the streets of Sunset City.
+                    Your enemies are waiting. Your dash is your weapon.
+
+                    <br><br>
+
+                    MOVE: WASD / ARROW KEYS
+                    <br>
+                    DASH: SPACE
+                    <br><br>
+
+                    Eliminate enemies ONLY while dashing.
+                </p>
+
+                <button id="startBtn">ENTER THE CITY</button>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

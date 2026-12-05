@@ -205,3 +205,6 @@ body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-sm
 
 /* 8. Soften the game canvas frame */
 canvas { border-width: 1px; border-color: #ff70ae; }
+
+/* 9. Improve canvas depth and shadow */
+canvas { box-shadow: 0 0 18px #ff168544, inset 0 0 24px #090b1933; }

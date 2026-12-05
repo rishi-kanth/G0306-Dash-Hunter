@@ -238,3 +238,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 19. Refine overlay subtitle typography */
 .overlay-content h2 { letter-spacing: .8px; color: #f4d9e8; }
+
+/* 20. Improve overlay paragraph measure */
+.overlay-content p { max-width: 46ch; margin-left: auto; margin-right: auto; }

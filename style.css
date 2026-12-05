@@ -193,3 +193,6 @@ body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-sm
 
 /* 4. Polish the game logo lettering */
 .logo { line-height: 1.2; text-transform: uppercase; }
+
+/* 5. Add subtle logo accent glow */
+.logo { text-shadow: 0 0 8px #ff2785, 0 0 18px #ff278566; }

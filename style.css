@@ -199,3 +199,6 @@ body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-sm
 
 /* 6. Refine HUD alignment */
 .hud { align-items: center; flex-wrap: wrap; }
+
+/* 7. Give HUD values clearer contrast */
+.hud span { font-variant-numeric: tabular-nums; }

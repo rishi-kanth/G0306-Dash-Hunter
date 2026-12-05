@@ -229,3 +229,6 @@ button { transition: transform .18s ease, box-shadow .18s ease, filter .18s ease
 
 /* 16. Enhance button gradient on hover */
 button:hover { filter: brightness(1.12) saturate(1.08); }
+
+/* 17. Polish overlay panel appearance */
+#overlay { padding: 18px; }

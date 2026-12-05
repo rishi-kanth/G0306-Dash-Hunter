@@ -187,3 +187,6 @@ button:hover {
 
 /* 2. Refine page typography rendering */
 body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+
+/* 3. Improve game wrapper spacing */
+.game-wrapper { padding: 10px; }

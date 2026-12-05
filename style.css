@@ -202,3 +202,6 @@ body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-sm
 
 /* 7. Give HUD values clearer contrast */
 .hud span { font-variant-numeric: tabular-nums; }
+
+/* 8. Soften the game canvas frame */
+canvas { border-width: 1px; border-color: #ff70ae; }

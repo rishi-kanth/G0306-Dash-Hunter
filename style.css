@@ -241,3 +241,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 20. Improve overlay paragraph measure */
 .overlay-content p { max-width: 46ch; margin-left: auto; margin-right: auto; }
+
+/* 21. Polish dash meter track */
+.dash-bar { border: 1px solid #3a405b; background: #1b2037; }

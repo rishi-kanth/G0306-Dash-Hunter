@@ -235,3 +235,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 18. Improve overlay text spacing */
 .overlay-content h1 { line-height: 1.12; letter-spacing: 1px; }
+
+/* 19. Refine overlay subtitle typography */
+.overlay-content h2 { letter-spacing: .8px; color: #f4d9e8; }

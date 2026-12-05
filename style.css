@@ -217,3 +217,6 @@ canvas { box-shadow: 0 0 18px #ff168544, inset 0 0 24px #090b1933; }
 
 /* 12. Refine keyboard hint styling */
 .controls b { font-weight: 800; text-shadow: 0 0 8px #ff70ae55; }
+
+/* 13. Add button press feedback */
+button:active { transform: translateY(1px) scale(.98); }

@@ -247,3 +247,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 22. Add glow to dash meter fill */
 #dashFill { box-shadow: 0 0 10px #ff4e9b99; border-radius: inherit; }
+
+/* 23. Improve small-screen wrapper padding */
+@media (max-width: 650px) { .game-wrapper { width: 100%; padding: 8px; } }

@@ -250,3 +250,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 23. Improve small-screen wrapper padding */
 @media (max-width: 650px) { .game-wrapper { width: 100%; padding: 8px; } }
+
+/* 24. Keep buttons comfortable on touch screens */
+@media (max-width: 650px) { button { min-height: 44px; padding: 11px 18px; } }

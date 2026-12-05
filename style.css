@@ -208,3 +208,6 @@ canvas { border-width: 1px; border-color: #ff70ae; }
 
 /* 9. Improve canvas depth and shadow */
 canvas { box-shadow: 0 0 18px #ff168544, inset 0 0 24px #090b1933; }
+
+/* 10. Polish bottom control layout */
+.bottom { padding: 2px 1px 0; }

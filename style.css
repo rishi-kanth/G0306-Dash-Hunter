@@ -223,3 +223,6 @@ button:active { transform: translateY(1px) scale(.98); }
 
 /* 14. Improve button focus visibility */
 button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+/* 15. Smooth button hover transitions */
+button { transition: transform .18s ease, box-shadow .18s ease, filter .18s ease; }

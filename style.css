@@ -244,3 +244,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 21. Polish dash meter track */
 .dash-bar { border: 1px solid #3a405b; background: #1b2037; }
+
+/* 22. Add glow to dash meter fill */
+#dashFill { box-shadow: 0 0 10px #ff4e9b99; border-radius: inherit; }

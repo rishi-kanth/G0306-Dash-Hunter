@@ -184,3 +184,6 @@ button:hover {
 
 /* 1. Define reusable interface colors */
 :root { --dash-pink: #ff4e9b; --dash-purple: #a33eff; --dash-panel: #10162b; --dash-muted: #aab2ca; }
+
+/* 2. Refine page typography rendering */
+body { font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }

@@ -232,3 +232,6 @@ button:hover { filter: brightness(1.12) saturate(1.08); }
 
 /* 17. Polish overlay panel appearance */
 #overlay { padding: 18px; }
+
+/* 18. Improve overlay text spacing */
+.overlay-content h1 { line-height: 1.12; letter-spacing: 1px; }
